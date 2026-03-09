@@ -1,0 +1,24 @@
+{
+  "waitingList": [
+    {
+      "id": 1,
+      "email": "user1@example.com",
+      "name": "User One",
+      "date": "2023-10-27"
+    },
+    {
+      "id": 2,
+      "email": "user2@example.com",
+      "name": "User Two",
+      "date": "2023-10-26"
+    }
+  ],
+  "feedback": [
+    {
+      "id": 1,
+      "user": "User One",
+      "text": "Great platform!",
+      "rating": 5
+    }
+  ]
+}
